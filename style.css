@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: #333333;
+}
+
+
+p{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 96px;
+color: #DC99F3;
+}
+
+.first{
+    border: 10px solid #DC99F3;
+    border-radius: 35px;
+    width: 800px;
+    height: 289px;
+    margin: 189px;
+    display:flex;
+
+    gap: 10px;
+    justify-content: start;
+}
+
+.first>.one{
+    background-color: white;
+    width: 96.87835693359375px;
+    height: 167px;
+    border-radius: 30px;
+    margin: 50px 15px;
+
+}
+
+.second{
+    border: 10px solid #DC99F3;
+    border-radius: 35px;
+    width: 800px;
+    height: 289px;
+    margin: 189px;
+    display:flex;
+
+    gap: 10px;
+    justify-content: end;
+}
+
+.second>.two{
+    background-color: white;
+    width: 96.87835693359375px;
+    height: 167px;
+    border-radius: 30px;
+    margin: 50px 15px;
+
+}
+
+.third{
+    border: 10px solid #DC99F3;
+    border-radius: 35px;
+    width: 800px;
+    height: 289px;
+    margin: 189px;
+    display:flex;
+
+    gap: 10px;
+    justify-content: center;
+}
+
+.third>.three{
+    background-color: white;
+    width: 96.87835693359375px;
+    height: 167px;
+    border-radius: 30px;
+    margin: 50px 15px;
+
+}
+
+.fourth{
+    border: 10px solid #DC99F3;
+    border-radius: 35px;
+    width: 800px;
+    height: 289px;
+    margin: 189px;
+    display:flex;
+
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.fourth>.four{
+    background-color: white;
+    width: 96.87835693359375px;
+    height: 167px;
+    border-radius: 30px;
+    margin: 50px 15px;
+}
+
+.fivth{
+    border: 10px solid #DC99F3;
+    border-radius: 35px;
+    width: 800px;
+    height: 289px;
+    margin: 189px;
+     display:flex;
+
+    gap: 10px;
+    justify-content: space-around;
+}
+
+.fivth>.five{
+    background-color: white;
+    width: 96.87835693359375px;
+    height: 167px;
+    border-radius: 30px;
+    margin: 50px 15px;
+
+}
+
+.sixth{
+    border: 10px solid #DC99F3;
+    border-radius: 35px;
+    width: 800px;
+    height: 289px;
+    margin: 189px;
+     display:flex;
+
+    gap: 10px;
+    justify-content: space-evenly;
+}
+
+.sixth>.six{
+    background-color: white;
+    width: 96.87835693359375px;
+    height: 167px;
+    border-radius: 30px;
+    margin: 50px 15px;
+
+}
